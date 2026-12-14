@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حاسبة مكافأة نهاية الخدمة حسب نظام العمل السعودي | Saudi end of service calculator</title>
+  <meta name="description" content="احسب مكافأة نهاية الخدمة حسب نظام العمل السعودي (المواد 84 و85 و87): انتهاء العقد، الاستقالة، الفصل، مع تفصيل الحساب والمبلغ بالحروف. Saudi end of service award (EOSB) calculator.">
+  <meta property="og:title" content="حاسبة مكافأة نهاية الخدمة | Saudi EOSB Calculator">
+  <meta property="og:description" content="احسب مكافأتك حسب سبب انتهاء العلاقة ومدة الخدمة، مع شرح الحساب.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>💼</span> <span data-i18n="appName"></span></div>
+    <button id="uiLangBtn" type="button"></button>
+  </header>
+
+  <main class="wrap">
+    <section class="card hero">
+      <h1 data-i18n="heroTitle"></h1>
+      <p data-i18n="heroSub"></p>
+    </section>
+
+    <section class="card">
+      <div class="grid">
+        <label><span data-i18n="start"></span><input id="start" type="date"></label>
+        <label><span data-i18n="end"></span><input id="end" type="date"></label>
+      </div>
+      <label class="mt"><span data-i18n="reason"></span><select id="reason"></select></label>
+      <h2 class="h2 mt" data-i18n="wageTitle"></h2>
+      <div class="grid">
+        <label><span data-i18n="basic"></span><input id="basic" type="number" min="0" step="any" inputmode="decimal" class="ltr"></label>
+        <label><span data-i18n="housing"></span><input id="housing" type="number" min="0" step="any" inputmode="decimal" class="ltr"></label>
+        <label><span data-i18n="transport"></span><input id="transport" type="number" min="0" step="any" inputmode="decimal" class="ltr"></label>
+        <label><span data-i18n="other"></span><input id="other" type="number" min="0" step="any" inputmode="decimal" class="ltr"></label>
+      </div>
+      <details class="more">
+        <summary data-i18n="moreTitle"></summary>
+        <label class="mt"><span data-i18n="excluded"></span><input id="excluded" type="number" min="0" step="1" inputmode="numeric" class="ltr" value="0"></label>
+      </details>
+    </section>
+
+    <section class="card" id="result" aria-live="polite"></section>
+
+    <section class="card" id="compareCard">
+      <h2 class="h2" data-i18n="compareTitle"></h2>
+      <div class="table-scroll"><table class="data" id="compare"></table></div>
+    </section>
+
+    <p class="note" data-i18n="note"></p>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer"></span> ·
+    <a href="https://github.com/amenalseady11/saudi-eosb-calculator" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://amenalseady11.github.io/hijri-date-converter/" target="_blank" rel="noopener" data-i18n="hijriLink"></a>
+  </footer>
+  <script src="tafqeet.js"></script>
+  <script src="eosb.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

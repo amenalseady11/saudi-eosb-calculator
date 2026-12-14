@@ -1,0 +1,14 @@
+{
+  "name": "saudi-eosb-calculator",
+  "version": "1.0.0",
+  "description": "Saudi end of service award (EOSB) calculator under Labor Law Articles 84, 85 and 87, as a web tool and a small JavaScript library.",
+  "main": "eosb.js",
+  "files": ["eosb.js"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["saudi", "labor-law", "end-of-service", "eosb", "gratuity", "hr", "payroll", "ksa", "مكافأة-نهاية-الخدمة"],
+  "author": "Ameen Naji (https://github.com/amenalseady11)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/amenalseady11/saudi-eosb-calculator.git" },
+  "homepage": "https://amenalseady11.github.io/saudi-eosb-calculator/",
+  "engines": { "node": ">=16" }
+}
